@@ -1,1 +1,6 @@
-[[https://www.messenger.com/t/1696061610506597]]
+[[https://github.com/ritesh99rakesh/explanable_ML/blob/master/images/upload.png]]
+[[https://github.com/ritesh99rakesh/explanable_ML/blob/master/images/feature.png]]
+[[https://github.com/ritesh99rakesh/explanable_ML/blob/master/images/label.png]]
+[[https://github.com/ritesh99rakesh/explanable_ML/blob/master/images/parameter.png]]
+[[https://github.com/ritesh99rakesh/explanable_ML/blob/master/images/feature_particular.png]]
+[[https://github.com/ritesh99rakesh/explanable_ML/blob/master/images/result.png]]
